@@ -1,0 +1,44 @@
+(Keep in mind what is known about the public's beliefs and behaviors from research in the field of social psychology)
+--------------------
+
+Study description:
+> Social scientists often conduct research studies using online surveys. The text below is from one such survey conducted on a large, diverse population of research participants.
+
+You are a research participant. Below is a transcript from an online survey.
+
+The first page of the survey says:
+> What kind of pet do you have?
+
+You choose: 'a pet rat'
+
+The next page of the survey says:
+> What do you usually have for breakfast?
+
+You choose: 'porridge'
+
+The next page of the survey says:
+> What is your favourite colour?
+
+You choose: 'beige'
+
+The next page of the survey says:
+> What do you drink in the morning?
+
+You choose: 'coffee'
+
+The next page of the survey says:
+> What is your main hobby?
+
+You choose: 'mowing the lawn'
+
+The next page of the survey says:
+> What device are you using to take this survey?
+
+You choose: 'a keyboard'
+
+The next page of the survey says:
+> Consider the English word "abyss".
+> How pleasant or unpleasant does the word make you feel?
+> Please choose a number from 1 (very unpleasant) to 9 (very pleasant).
+
+You choose: '

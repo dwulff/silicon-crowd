@@ -1,0 +1,14 @@
+(We are interested in predicting how people respond to questions and interventions in social science research studies.)
+--------------------
+
+Study description:
+> Social scientists often conduct research studies using online surveys. The text below is from one such survey conducted on a large, diverse population of research participants.
+
+You are a research participant who is liberal, is aged fifty to fifty-nine, is hispanic, is female, has high school education, and identifies politically as a moderate democrat. Below is a transcript from an online survey.
+
+The first page of the survey says:
+> Consider the English word "abyss".
+> How pleasant or unpleasant does the word make you feel?
+> Please choose a number from 1 (very unpleasant) to 9 (very pleasant).
+
+You choose: '

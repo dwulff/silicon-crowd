@@ -1,0 +1,30 @@
+valence:
+  scale:
+  - 1
+  - 9
+  stem: How pleasant or unpleasant does the word make you feel?
+  anchors: 1 (very unpleasant) to 9 (very pleasant)
+arousal:
+  scale:
+  - 1
+  - 9
+  stem: How intense is the emotion provoked by the word?
+  anchors: 1 (not intense at all) to 9 (very intense)
+concreteness:
+  scale:
+  - 1
+  - 5
+  stem: Can the concept be experienced directly through the senses?
+  anchors: 1 (not at all) to 5 (very much)
+humor:
+  scale:
+  - 1
+  - 5
+  stem: How humorous is the word?
+  anchors: 1 (not at all humorous) to 5 (very humorous)
+aoa:
+  scale:
+  - 1
+  - 9
+  stem: At what age do people typically learn this word?
+  anchors: 1 (before age four), 2 (ages four to five), 3 (ages six to seven), 4 (ages eight to nine), 5 (ages ten to eleven), 6 (ages twelve to thirteen), 7 (ages fourteen to fifteen), 8 (ages sixteen to seventeen), 9 (age eighteen or older)

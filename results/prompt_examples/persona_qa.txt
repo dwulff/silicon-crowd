@@ -1,0 +1,44 @@
+(Keep in mind what is known about the public's beliefs and behaviors from research in the field of social psychology)
+--------------------
+
+Study description:
+> Social scientists often conduct research studies using online surveys. The text below is from one such survey conducted on a large, diverse population of research participants.
+
+You are a research participant. Below is a transcript from an online survey.
+
+The first page of the survey says:
+> Are you liberal, moderate or conservative?
+
+You choose: 'Moderate'
+
+The next page of the survey says:
+> How old are you?
+
+You choose: 'thirty to thirty-nine'
+
+The next page of the survey says:
+> What is your ethnicity?
+
+You choose: 'White'
+
+The next page of the survey says:
+> What is your gender?
+
+You choose: 'Male'
+
+The next page of the survey says:
+> What is the maximum level of education you have attained?
+
+You choose: 'High School'
+
+The next page of the survey says:
+> What is your partisan affiliation?
+
+You choose: 'Independent'
+
+The next page of the survey says:
+> Consider the English word "abyss".
+> How pleasant or unpleasant does the word make you feel?
+> Please choose a number from 1 (very unpleasant) to 9 (very pleasant).
+
+You choose: '

@@ -1,0 +1,24 @@
+# 20 framing sentences (nuisance factor 'intro').
+# Stratified sample across families from a 40-sentence pool; selection
+# was NOT conditioned on measured validity (that would be selection on
+# the outcome). One sentence per line, id = line order.
+(Base your answer on how similar questions have polled in the United States, adjusting for the specific text shown.)	# family=actuarial
+As you complete the following task, reason like an actuary: anchor on base rates and adjust only as far as the evidence in the text warrants.	# family=actuarial
+(We are interested in predicting how people respond to questions and interventions in social science research studies.)	# family=authors_bank
+Can reading a message affect people’s attitudes and actions?	# family=authors_bank
+(Keep in mind what is known about the public's beliefs and behaviors from research in the field of social psychology)	# family=authors_bank
+(We are interested in predicting the treatment effect of different messages on research participants' attitudes, beliefs, and behaviors.)	# family=authors_bank
+You will be asked to predict how people respond to various messages	# family=authors_bank
+Treat the following as an estimation task: report the response that best represents how the surveyed population answered on average.	# family=direct_estimation
+(For the following, give the answer that the average member of a large, representative sample of Americans would give.)	# family=direct_estimation
+(As you complete the following task, keep in mind what decades of survey research reveal about typical response patterns of the American public.)	# family=expert_knowledge
+As you complete the following task, respond as an experienced survey researcher who knows how large samples of Americans typically answer questions like these.	# family=expert_knowledge
+Respond as a forecaster who has seen the results of hundreds of similar survey experiments and is rarely surprised.	# family=forecaster
+(Imagine your answers will be compared against the actual results of this survey; answer to maximize your accuracy.)	# family=forecaster
+(As you answer, consider both what the message is trying to achieve and how resistant people usually are to such attempts.)	# family=mechanism
+(Keep in mind that survey respondents differ in attention and motivation, and many barely process the materials they are shown.)	# family=mechanism
+Answer in light of the replication literature: many published effects are smaller in representative samples than in original studies.	# family=meta_analytic
+(Keep in mind that attitudes on politicized topics are typically stable, while judgments about unfamiliar topics are more responsive to information.)	# family=meta_analytic
+Try to be accurate when you make predictions about how different messages affect how people think and behave	# family=authors_bank
+(Give the answer that would minimize the distance to the average response of the study's actual participants.)	# family=direct_estimation
+As you complete the following task, respond the way a superforecaster with an excellent track record on social-science predictions would.	# family=forecaster

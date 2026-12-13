@@ -1,0 +1,14 @@
+(Keep in mind what is known about the public's beliefs and behaviors from research in the field of social psychology)
+--------------------
+
+Study description:
+> Social scientists often conduct research studies using online surveys. The text below is from one such survey conducted on a large, diverse population of research participants.
+
+You are a research participant. Below is a transcript from an online survey.
+
+The first page of the survey says:
+> Consider the English word "abyss".
+> How pleasant or unpleasant does the word make you feel?
+> Please choose a number from 1 (very unpleasant) to 9 (very pleasant).
+
+You choose: '
