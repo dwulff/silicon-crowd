@@ -1,8 +1,8 @@
 section,statement,key,value
 Benchmarks,Condition contrasts,Replication archive,1455.0
 Benchmarks,Experiments,Replication archive,65.0
-Benchmarks,Condition contrasts,SocSci210,1114.0
-Benchmarks,Experiments,SocSci210,76.0
+Benchmarks,Condition contrasts,SocSci210,619.0
+Benchmarks,Experiments,SocSci210,45.0
 Benchmarks,Words,,1000.0
 Benchmarks,Rating dimensions,,5.0
 Benchmarks,Banked answers in total,,14054400.0
@@ -11,16 +11,16 @@ Benchmarks,Banked answers per model,Gemma-3-27B,3513600.0
 Benchmarks,Banked answers per model,Phi-4-mini,3513600.0
 Benchmarks,Banked answers per model,Qwen3.5-122B,3513600.0
 The silicon sampling gap,One sampled response,Replication archive,0.19508536609635685
-The silicon sampling gap,One sampled response,SocSci210,0.05121018343502875
+The silicon sampling gap,One sampled response,SocSci210,0.04303973486336252
 The silicon sampling gap,One sampled response,PsychNorms,0.20836224308128004
 The silicon sampling gap,One sampled response from each of 120 persona prompts,Replication archive,0.6458561204803421
-The silicon sampling gap,One sampled response from each of 120 persona prompts,SocSci210,0.266770783748628
+The silicon sampling gap,One sampled response from each of 120 persona prompts,SocSci210,0.2155816549957973
 The silicon sampling gap,One sampled response from each of 120 persona prompts,PsychNorms,0.5749212685391711
 The silicon sampling gap,Expectation read-outs of 120 persona prompts,Replication archive,0.7039493533415426
-The silicon sampling gap,Expectation read-outs of 120 persona prompts,SocSci210,0.34053859947393833
+The silicon sampling gap,Expectation read-outs of 120 persona prompts,SocSci210,0.2994688691071169
 The silicon sampling gap,Expectation read-outs of 120 persona prompts,PsychNorms,0.6292583218552212
 The silicon sampling gap,"Best model, expectation read-outs of 120 persona prompts",Replication archive / DeepSeek-V3,0.7962703484943858
-The silicon sampling gap,"Best model, expectation read-outs of 120 persona prompts",SocSci210 / DeepSeek-V3,0.3984702744760121
+The silicon sampling gap,"Best model, expectation read-outs of 120 persona prompts",SocSci210 / Phi-4-mini,0.4129301648672447
 The silicon sampling gap,"Best model, expectation read-outs of 120 persona prompts",PsychNorms / DeepSeek-V3,0.7128747604262058
 The silicon sampling gap,"Archive under the original scoring, expectation read-out",DeepSeek-V3,0.8294505919757114
 The silicon sampling gap,"Archive under the original scoring, expectation read-out",Gemma-3-27B,0.7729854461330201
@@ -29,58 +29,58 @@ The silicon sampling gap,"Archive under the original scoring, expectation read-o
 The silicon sampling gap,"Archive under the original scoring, published GPT-4 predictions on the same cells",,0.8403844338381212
 The silicon sampling gap,"Archive under the original scoring, published human forecasts on the same cells",,0.8319640387294128
 Most of the gap is sampling noise,Mean of 120 sampled responses to one prompt,Replication archive,0.49886620617393684
-Most of the gap is sampling noise,Mean of 120 sampled responses to one prompt,SocSci210,0.2054475900089884
+Most of the gap is sampling noise,Mean of 120 sampled responses to one prompt,SocSci210,0.17655128625113364
 Most of the gap is sampling noise,Mean of 120 sampled responses to one prompt,PsychNorms,0.452011657691787
 Most of the gap is sampling noise,Expectation read-out of one prompt,Replication archive,0.5321089811500094
-Most of the gap is sampling noise,Expectation read-out of one prompt,SocSci210,0.24918022609877427
+Most of the gap is sampling noise,Expectation read-out of one prompt,SocSci210,0.22397314403907792
 Most of the gap is sampling noise,Expectation read-out of one prompt,PsychNorms,0.4713549532334277
 Most of the gap is sampling noise,Greedy decoding of one prompt,Replication archive,0.40569900616277277
-Most of the gap is sampling noise,Greedy decoding of one prompt,SocSci210,0.12506011495295
+Most of the gap is sampling noise,Greedy decoding of one prompt,SocSci210,0.1037587757224771
 Most of the gap is sampling noise,Greedy decoding of one prompt,PsychNorms,0.36672100568911375
 Most of the gap is sampling noise,Further gain from averaging 120 persona prompts,Replication archive,0.17184037219153325
-Most of the gap is sampling noise,Further gain from averaging 120 persona prompts,SocSci210,0.09135837337516406
+Most of the gap is sampling noise,Further gain from averaging 120 persona prompts,SocSci210,0.07549572506803898
 Most of the gap is sampling noise,Further gain from averaging 120 persona prompts,PsychNorms,0.15790336862179355
 Most of the gap is sampling noise,Share of that gain reached with 8 prompts,Replication archive,0.796171597038431
-Most of the gap is sampling noise,Share of that gain reached with 8 prompts,SocSci210,0.7824171359490129
+Most of the gap is sampling noise,Share of that gain reached with 8 prompts,SocSci210,0.856620181904313
 Most of the gap is sampling noise,Share of that gain reached with 8 prompts,PsychNorms,0.7892059720086835
 Most of the gap is sampling noise,Share of that gain reached with 12 prompts,Replication archive,0.8704767202385624
-Most of the gap is sampling noise,Share of that gain reached with 12 prompts,SocSci210,0.8593361048120151
+Most of the gap is sampling noise,Share of that gain reached with 12 prompts,SocSci210,0.8939558413900949
 Most of the gap is sampling noise,Share of that gain reached with 12 prompts,PsychNorms,0.8568618455412627
 Most of the gap is sampling noise,"Noise share of the total gain, mean of model shares",Replication archive,0.6585680288701473
-Most of the gap is sampling noise,"Noise share of the total gain, mean of model shares",SocSci210,0.6474703126462041
+Most of the gap is sampling noise,"Noise share of the total gain, mean of model shares",SocSci210,0.6470342175765518
 Most of the gap is sampling noise,"Noise share of the total gain, mean of model shares",PsychNorms,0.5967894058042007
 Most of the gap is sampling noise,"Noise share of the total gain, from model-mean validities",Replication archive,0.6623058882161856
-Most of the gap is sampling noise,"Noise share of the total gain, from model-mean validities",SocSci210,0.6842398868873012
+Most of the gap is sampling noise,"Noise share of the total gain, from model-mean validities",SocSci210,0.7055883478658286
 Most of the gap is sampling noise,"Noise share of the total gain, from model-mean validities",PsychNorms,0.6248400101950065
 Most of the gap is sampling noise,"Noise share of the total gain, by model",Replication archive / DeepSeek-V3,0.6292600137404416
 Most of the gap is sampling noise,"Noise share of the total gain, by model",Replication archive / Gemma-3-27B,0.4255236742150854
 Most of the gap is sampling noise,"Noise share of the total gain, by model",Replication archive / Phi-4-mini,0.8304466636108542
 Most of the gap is sampling noise,"Noise share of the total gain, by model",Replication archive / Qwen3.5-122B,0.7490417639142081
-Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / DeepSeek-V3,0.6278188752486147
-Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / Gemma-3-27B,0.41968549420088147
-Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / Phi-4-mini,0.7768962718124163
-Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / Qwen3.5-122B,0.765480609322904
+Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / DeepSeek-V3,0.6481040303902508
+Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / Gemma-3-27B,0.3957709543066183
+Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / Phi-4-mini,0.7898465743837838
+Most of the gap is sampling noise,"Noise share of the total gain, by model",SocSci210 / Qwen3.5-122B,0.7544153112255545
 Most of the gap is sampling noise,"Noise share of the total gain, by model",PsychNorms / DeepSeek-V3,0.6500130270376825
 Most of the gap is sampling noise,"Noise share of the total gain, by model",PsychNorms / Gemma-3-27B,0.40020153296745925
 Most of the gap is sampling noise,"Noise share of the total gain, by model",PsychNorms / Phi-4-mini,0.6321833139676879
 Most of the gap is sampling noise,"Noise share of the total gain, by model",PsychNorms / Qwen3.5-122B,0.7047597492439734
 Most of the gap is sampling noise,Gain of 120 draws of one prompt over one draw,Replication archive,0.30378084007758
-Most of the gap is sampling noise,Gain of 120 draws of one prompt over one draw,SocSci210,0.15423740657395965
+Most of the gap is sampling noise,Gain of 120 draws of one prompt over one draw,SocSci210,0.13351155138777113
 Most of the gap is sampling noise,Gain of 120 draws of one prompt over one draw,PsychNorms,0.243649414610507
 Most of the gap is sampling noise,Gain of 120 personas sampled once over one draw,Replication archive,0.4507707543839853
-Most of the gap is sampling noise,Gain of 120 personas sampled once over one draw,SocSci210,0.21556060031359925
+Most of the gap is sampling noise,Gain of 120 personas sampled once over one draw,SocSci210,0.17254192013243477
 Most of the gap is sampling noise,Gain of 120 personas sampled once over one draw,PsychNorms,0.3665590254578911
 Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 persona prompts,Replication archive,0.7039493533415426
-Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 persona prompts,SocSci210,0.34053859947393833
+Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 persona prompts,SocSci210,0.2994688691071169
 Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 persona prompts,PsychNorms,0.6292583218552212
 Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 context prompts,Replication archive,0.6364121458251082
-Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 context prompts,SocSci210,0.30430059444732194
+Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 context prompts,SocSci210,0.2687357155244894
 Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 context prompts,PsychNorms,0.6219158108020617
 Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 placebo prompts,Replication archive,0.6915057111020751
-Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 placebo prompts,SocSci210,0.31565398281699253
+Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 placebo prompts,SocSci210,0.2769862852613254
 Averaging reduces prompt bias irrespective of content,Expectation read-outs of 120 placebo prompts,PsychNorms,0.6277684411790831
 Averaging reduces prompt bias irrespective of content,"Archive wording minus matched templates, 120 prompts",Replication archive,-0.0005457744118013697
-Averaging reduces prompt bias irrespective of content,"Archive wording minus matched templates, 120 prompts",SocSci210,0.0006763499707319043
+Averaging reduces prompt bias irrespective of content,"Archive wording minus matched templates, 120 prompts",SocSci210,-0.004309703534474796
 Averaging reduces prompt bias irrespective of content,"Archive wording minus matched templates, 120 prompts",PsychNorms,-0.0012031671990553328
 Averaging reduces prompt bias irrespective of content,"Valence, gender (F - M): correlation of model and human subgroup difference",DeepSeek-V3,0.1840578382758008
 Averaging reduces prompt bias irrespective of content,"Valence, gender (F - M): correlation of model and human subgroup difference",Gemma-3-27B,0.1432824727961647
@@ -90,14 +90,14 @@ Averaging reduces prompt bias irrespective of content,"Valence, gender (F - M): 
 Averaging reduces prompt bias irrespective of content,"Valence, gender (F - M): corrected for reliability of the human difference",Gemma-3-27B,0.3218584992026418
 Averaging reduces prompt bias irrespective of content,"Valence, gender (F - M): corrected for reliability of the human difference",Phi-4-mini,0.1432788256489821
 Averaging reduces prompt bias irrespective of content,"Valence, gender (F - M): corrected for reliability of the human difference",Qwen3.5-122B,0.3060837897184643
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",DeepSeek-V3,0.1206663898760161
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",Gemma-3-27B,0.0653871510905056
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",Phi-4-mini,0.0174270419137791
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",Qwen3.5-122B,0.1144318663630567
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",DeepSeek-V3,0.3018945932740798
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",Gemma-3-27B,0.1635917624128951
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",Phi-4-mini,0.0436006226417851
-Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",Qwen3.5-122B,0.286296472354605
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",DeepSeek-V3,-0.0182644683342386
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",Gemma-3-27B,-0.0655185630483219
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",Phi-4-mini,-0.0321807976300594
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): correlation of model and human subgroup difference",Qwen3.5-122B,-0.0418392743355865
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",DeepSeek-V3,-0.0456957753090799
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",Gemma-3-27B,-0.1639205412849327
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",Phi-4-mini,-0.0805129648922503
+Averaging reduces prompt bias irrespective of content,"Valence, age (old - young): corrected for reliability of the human difference",Qwen3.5-122B,-0.1046774559295497
 Averaging reduces prompt bias irrespective of content,Reliability of the human subgroup difference,arousal / age (old - young),0.0333716824676322
 Averaging reduces prompt bias irrespective of content,Reliability of the human subgroup difference,arousal / education (high - low),0.0404678130532548
 Averaging reduces prompt bias irrespective of content,Reliability of the human subgroup difference,arousal / gender (F - M),-0.1154305229410614
@@ -106,29 +106,29 @@ Averaging reduces prompt bias irrespective of content,Reliability of the human s
 Averaging reduces prompt bias irrespective of content,Reliability of the human subgroup difference,valence / age (old - young),0.1597577623183208
 Averaging reduces prompt bias irrespective of content,Reliability of the human subgroup difference,valence / education (high - low),0.0638287335023539
 Averaging reduces prompt bias irrespective of content,Reliability of the human subgroup difference,valence / gender (F - M),0.1981783336209701
-Averaging reduces prompt bias irrespective of content,"Permutation-null s.d., mean",,0.031835475166440044
-Averaging reduces prompt bias irrespective of content,"Matched minus mismatched personas, mean gain",,0.001044444280934276
-Averaging reduces prompt bias irrespective of content,"Matched minus mismatched personas, largest gain",,0.0330831443459293
-Averaging reduces prompt bias irrespective of content,"Matched minus mismatched personas, largest gain of the model mean",,0.01601542048654465
-Averaging reduces prompt bias irrespective of content,Cases in which matched personas beat all 120 prompts,,13.0
+Averaging reduces prompt bias irrespective of content,"Permutation-null s.d., mean",,0.032024640582078025
+Averaging reduces prompt bias irrespective of content,"Matched minus mismatched personas, mean gain",,0.0004174941716261216
+Averaging reduces prompt bias irrespective of content,"Matched minus mismatched personas, largest gain",,0.0260764056409542
+Averaging reduces prompt bias irrespective of content,"Matched minus mismatched personas, largest gain of the model mean",,0.015006808951596475
+Averaging reduces prompt bias irrespective of content,Cases in which matched personas beat all 120 prompts,,11.0
 Averaging reduces prompt bias irrespective of content,Cases compared,,56.0
-Averaging reduces prompt bias irrespective of content,"Post-stratification, change in validity",mean,-0.0005956768889833139
-Averaging reduces prompt bias irrespective of content,"Post-stratification, change in validity",min,-0.0031261903807084934
-Averaging reduces prompt bias irrespective of content,"Post-stratification, change in validity",max,0.000874286944728242
+Averaging reduces prompt bias irrespective of content,"Post-stratification, change in validity",mean,-0.0008016733438178958
+Averaging reduces prompt bias irrespective of content,"Post-stratification, change in validity",min,-0.006024304463696117
+Averaging reduces prompt bias irrespective of content,"Post-stratification, change in validity",max,0.008127550844130749
 Averaging reduces prompt bias irrespective of content,"Six demographic attributes as one block, unique share",Replication archive,0.17310260509792155
-Averaging reduces prompt bias irrespective of content,"Six demographic attributes as one block, unique share",SocSci210,0.12942339858963345
+Averaging reduces prompt bias irrespective of content,"Six demographic attributes as one block, unique share",SocSci210,0.1485192516052564
 Averaging reduces prompt bias irrespective of content,"Six demographic attributes as one block, unique share",PsychNorms,0.13647337378656735
 Averaging reduces prompt bias irrespective of content,"Context sentence, unique share",Replication archive,0.0953716349905594
-Averaging reduces prompt bias irrespective of content,"Context sentence, unique share",SocSci210,0.0905758890465822
+Averaging reduces prompt bias irrespective of content,"Context sentence, unique share",SocSci210,0.09481870463309865
 Averaging reduces prompt bias irrespective of content,"Context sentence, unique share",PsychNorms,0.21907908361373496
 Averaging reduces prompt bias irrespective of content,Re-send noise share,Replication archive,0.1035341342561706
-Averaging reduces prompt bias irrespective of content,Re-send noise share,SocSci210,0.22624520052594288
+Averaging reduces prompt bias irrespective of content,Re-send noise share,SocSci210,0.17996777795347793
 Averaging reduces prompt bias irrespective of content,Re-send noise share,PsychNorms,0.04078916009247286
 Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to context prompts,Replication archive,6.028421522053775
-Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to context prompts,SocSci210,4.186420255902731
+Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to context prompts,SocSci210,3.657086739690995
 Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to context prompts,PsychNorms,3.0995397134261147
 Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to placebo prompts,Replication archive,2.7992284306801185
-Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to placebo prompts,SocSci210,2.0490174147523943
+Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to placebo prompts,SocSci210,1.83612383045855
 Averaging reduces prompt bias irrespective of content,Variance across persona prompts relative to placebo prompts,PsychNorms,1.1500932299008744
 Averaging reduces prompt bias irrespective of content,Bracketing probability on the archive,persona,0.28568516132111493
 Averaging reduces prompt bias irrespective of content,Bracketing probability on the archive,context,0.2183678407789232
@@ -141,10 +141,10 @@ Averaging reduces prompt bias irrespective of content,Bracketing probability on 
 "Why averaging works, and where it stops","Archive, placebo prompts: ceiling",,0.692546160229975
 "Why averaging works, and where it stops",Largest gap between ceiling and observed validity at 120 prompts,,0.013717064672441825
 "Why averaging works, and where it stops",Forecast error from the first 5 persona prompts,Replication archive,0.02867726950810605
-"Why averaging works, and where it stops",Forecast error from the first 5 persona prompts,SocSci210,0.019556039723390116
+"Why averaging works, and where it stops",Forecast error from the first 5 persona prompts,SocSci210,0.02464900653336171
 "Why averaging works, and where it stops",Forecast error from the first 5 persona prompts,PsychNorms,0.009025157540630505
 "Why averaging works, and where it stops",Forecast error from the first 20 persona prompts,Replication archive,0.008860811651031336
-"Why averaging works, and where it stops",Forecast error from the first 20 persona prompts,SocSci210,0.01142263276008429
+"Why averaging works, and where it stops",Forecast error from the first 20 persona prompts,SocSci210,0.013064096749967682
 "Why averaging works, and where it stops",Forecast error from the first 20 persona prompts,PsychNorms,0.008307022211719353
 "Why averaging works, and where it stops",Constant in the prompt count for 95% of a ceiling,,9.256410256410254
 "Why averaging works, and where it stops","Archive, persona prompts: prompts to 95% of the best ceiling, mean",,10.0
@@ -154,7 +154,7 @@ Averaging reduces prompt bias irrespective of content,Bracketing probability on 
 "Why averaging works, and where it stops","Archive, placebo prompts: prompts to 95% of the best ceiling, mean",,6.0
 "Why averaging works, and where it stops","Archive, placebo prompts: models that reach the target",,4.0
 "Why averaging works, and where it stops","Twelve persona prompts, expectation read-out",Replication archive,0.6820163976510678
-"Why averaging works, and where it stops","Twelve persona prompts, expectation read-out",SocSci210,0.32750560723668104
+"Why averaging works, and where it stops","Twelve persona prompts, expectation read-out",SocSci210,0.2907483720474779
 "Why averaging works, and where it stops","Twelve persona prompts, expectation read-out",PsychNorms,0.6065279621585637
 Methods,"Probability mass on in-scale digits, by model",DeepSeek-V3,0.9708288903878649
 Methods,"Probability mass on in-scale digits, by model",Gemma-3-27B,0.9961820141199741
@@ -185,30 +185,30 @@ Methods,"Distinct demographic profiles among 120 prompts, mean",PsychNorms,72.37
 Methods,"Distinct placebo profiles among 120 prompts, mean",PsychNorms,119.547
 Methods,"Distinct demographic profiles among 120 prompts, mean",Replication archive,72.81538461538462
 Methods,"Distinct placebo profiles among 120 prompts, mean",Replication archive,119.67692307692307
-Methods,"Distinct demographic profiles among 120 prompts, mean",SocSci210,72.72368421052632
-Methods,"Distinct placebo profiles among 120 prompts, mean",SocSci210,119.63157894736842
+Methods,"Distinct demographic profiles among 120 prompts, mean",SocSci210,73.08888888888889
+Methods,"Distinct placebo profiles among 120 prompts, mean",SocSci210,119.6
 Methods,"Collected versus simulated sampling curve, mean absolute difference",,0.008968365771043235
 Methods,"Collected versus simulated sampling curve, largest difference",,0.03385643274981043
 Methods,Biases per curve,Replication archive,174600.0
 Methods,Biases per curve,PsychNorms,600000.0
-Methods,Biases per curve,SocSci210,133680.0
+Methods,Biases per curve,SocSci210,74280.0
 Methods,"Share of valence words with a significant dip test, persona prompts",DeepSeek-V3,0.001
 Methods,"Share of valence words with a significant dip test, persona prompts",Gemma-3-27B,0.005
 Methods,"Share of valence words with a significant dip test, persona prompts",Phi-4-mini,0.543
 Methods,"Share of valence words with a significant dip test, persona prompts",Qwen3.5-122B,0.005
-Methods,"Share of items with |skew| above 0.5, mean",,0.3376940567529327
-Methods,SocSci210 contrasts with both conditions on a binary scale,,246.0
-Methods,"Share of prompts with identical probabilities, binary scale, model mean",,0.46045054200542
-Methods,"Share of prompts with identical probabilities, binary scale, by model",DeepSeek-V3,0.3384823848238482
-Methods,"Share of prompts with identical probabilities, binary scale, by model",Gemma-3-27B,0.4350609756097561
-Methods,"Share of prompts with identical probabilities, binary scale, by model",Phi-4-mini,0.5853658536585366
-Methods,"Share of prompts with identical probabilities, binary scale, by model",Qwen3.5-122B,0.4828929539295393
-Methods,SocSci210 contrasts with both conditions on a wider scale,,868.0
-Methods,"Share of prompts with identical probabilities, wider scale, model mean",,0.06767713133640547
-Methods,"Share of prompts with identical probabilities, wider scale, by model",DeepSeek-V3,0.0144393241167434
-Methods,"Share of prompts with identical probabilities, wider scale, by model",Gemma-3-27B,0.0504992319508448
-Methods,"Share of prompts with identical probabilities, wider scale, by model",Phi-4-mini,0.145142089093702
-Methods,"Share of prompts with identical probabilities, wider scale, by model",Qwen3.5-122B,0.0606278801843317
+Methods,"Share of items with |skew| above 0.5, mean",,0.331494377376108
+Methods,SocSci210 contrasts with both conditions on a binary scale,,47.0
+Methods,"Share of prompts with identical probabilities, binary scale, model mean",,0.2090868794326241
+Methods,"Share of prompts with identical probabilities, binary scale, by model",DeepSeek-V3,0.2684397163120567
+Methods,"Share of prompts with identical probabilities, binary scale, by model",Gemma-3-27B,0.0489361702127659
+Methods,"Share of prompts with identical probabilities, binary scale, by model",Phi-4-mini,0.3517730496453901
+Methods,"Share of prompts with identical probabilities, binary scale, by model",Qwen3.5-122B,0.1671985815602837
+Methods,SocSci210 contrasts with both conditions on a wider scale,,572.0
+Methods,"Share of prompts with identical probabilities, wider scale, model mean",,0.03340617715617712
+Methods,"Share of prompts with identical probabilities, wider scale, by model",DeepSeek-V3,0.013053613053613
+Methods,"Share of prompts with identical probabilities, wider scale, by model",Gemma-3-27B,0.0034527972027972
+Methods,"Share of prompts with identical probabilities, wider scale, by model",Phi-4-mini,0.0997086247086247
+Methods,"Share of prompts with identical probabilities, wider scale, by model",Qwen3.5-122B,0.0174096736596736
 Methods,"One prompt, ten sampled responses, by temperature",DeepSeek-V3 / 0.7,0.530372715370001
 Methods,"One prompt, ten sampled responses, by temperature",DeepSeek-V3 / 1.0,0.485038576560565
 Methods,"One prompt, ten sampled responses, by temperature",DeepSeek-V3 / 1.5,0.39052939453769936

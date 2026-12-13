@@ -72,8 +72,8 @@ def main():
         ax.set_xticks(range(len(SPLITS)))
         ax.set_xticklabels([sl for _, sl in SPLITS], fontsize=6.5)
         ax.set_xlim(-0.6, len(SPLITS) - 0.4)
-        ax.set_ylim(-0.15, 0.5)
-        ax.set_yticks([0, 0.1, 0.2, 0.3, 0.4, 0.5])
+        ax.set_ylim(-0.25, 0.5)
+        ax.set_yticks([-0.2, -0.1, 0, 0.1, 0.2, 0.3, 0.4, 0.5])
         ax.set_title(dl, color=INK, pad=4)
         if j == 0:
             ax.set_ylabel("r: model vs human\nsubgroup difference")

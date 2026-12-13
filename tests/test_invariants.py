@@ -20,7 +20,7 @@ def test_data_files_are_the_published_versions():
 
 
 def test_benchmarks_have_the_reported_size_and_single_digit_scales():
-    for name, contrasts, studies in (("archive", 1455, 65), ("socsci210", 1114, 76)):
+    for name, contrasts, studies in (("archive", 1455, 65), ("socsci210", 619, 45)):
         items, effects = data.criterion(name)
         assert len(effects) == contrasts and effects.study.nunique() == studies
         assert (items.lo >= 0).all() and (items.hi <= 9).all()
@@ -114,3 +114,21 @@ def test_variance_components_sum_to_one():
     )
     assert (part.noise >= 0).all() and (part.non_additive >= 0).all()
     assert (part.loc[part.arm == "context", "profile_block_unique"] == 0).all()
+
+
+def test_every_persona_belongs_to_a_subgroup():
+    """No persona may drop out of a subgroup comparison because of its label."""
+    from silicon_crowd.demographics import AGE_GROUPS, model_groups
+    from silicon_crowd.profiles import word_profiles
+
+    prof = word_profiles()
+    for dim, (young, old) in AGE_GROUPS.items():
+        assert not set(young) & set(old)
+        g = model_groups(prof, dim)
+        assert g["gender (F - M)"].notna().all()
+        assert g["education (high - low)"].notna().all()
+        age = g["age (old - young)"]
+        if dim == "humor":  # the band that straddles the human boundary is left out
+            assert set(prof.age[age.isna()]) == {"thirty to thirty-nine"}
+        else:
+            assert age.notna().all()

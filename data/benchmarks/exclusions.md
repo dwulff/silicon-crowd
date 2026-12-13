@@ -20,7 +20,16 @@ because the model's answer is read from its first token.
 | Negative scale shifted to 1..N | cells | 1363 | 1363 | 0 | The scale extended below zero and was shifted to start at one; a contrast is a difference of two cell means, so the shift leaves it unchanged |
 | Answers collected before the shift | contrasts | 1121 | 1114 | 7 | The stored answers for a shifted cell were collected on the original negative scale and cannot be scored |
 
-Scored: 1,114 contrasts from 76 studies.
+| Several stimulus texts for one condition | contrasts | 1114 | 681 | 433 | In the participant-level data, the task index of at least one of the two conditions covers several stimulus texts (different questions or stimulus variants), so the condition mean does not correspond to a single text |
+| Same stimulus text in both conditions | contrasts | 681 | 619 | 62 | Each condition has one stimulus text and the two texts are identical, so the source does not describe the manipulation |
+
+Scored: 619 contrasts from 45 studies.
+
+SocSci210 records one row per participant response, each with the stimulus text
+that participant answered. Human condition means are means over those
+responses. A contrast is scored only if each of its two conditions corresponds
+to exactly one stimulus text and the two texts differ, so that the models and
+the participants respond to the same text.
 
 ## Replication archive
 

@@ -51,7 +51,7 @@ instead of `dist`; `value` is their mean.
 |---|---|
 | `archive_items.csv` | Every experimental condition of the replication archive (Ashokkumar et al., 2026) that is scored: `study`, `condition`, `task` (outcome), `page` (survey text shown), scale bounds `lo` and `hi`, and `scale_flip` (true if a higher value means less of the outcome) |
 | `archive_effects.csv` | Human treatment effects: `effect` is the difference between `condition` and `reference` on outcome `task`, on a 0-1 metric. Pairs can appear more than once or in both directions; the analysis keeps one row per pair |
-| `socsci210_items.csv`, `socsci210_effects.csv` | The same for SocSci210 (Kolluri et al., 2025), for studies outside the replication archive |
+| `socsci210_items.csv`, `socsci210_effects.csv` | The same for SocSci210 (Kolluri et al., 2025), for studies outside the replication archive. The effects file holds the scored contrasts: those in which each condition corresponds to exactly one stimulus text in the participant-level data and the two texts differ. The items file also lists conditions that were answered by the models but belong to no scored contrast |
 | `word_norms.csv` | Human ratings of 1,000 English words on the five dimensions, from PsychNorms (Hussain et al., 2024) |
 | `subgroup_norms_valence_arousal.csv` | Valence and arousal means by rater gender, age and education (Warriner et al., 2013) |
 | `subgroup_norms_humor.csv` | Humour means by rater gender and age (Engelthaler and Hills, 2018) |
