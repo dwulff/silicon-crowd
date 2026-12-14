@@ -22,14 +22,21 @@ because the model's answer is read from its first token.
 
 | Several stimulus texts for one condition | contrasts | 1114 | 681 | 433 | In the participant-level data, the task index of at least one of the two conditions covers several stimulus texts (different questions or stimulus variants), so the condition mean does not correspond to a single text |
 | Same stimulus text in both conditions | contrasts | 681 | 619 | 62 | Each condition has one stimulus text and the two texts are identical, so the source does not describe the manipulation |
+| Human responses outside the stated scale | contrasts | 619 | 618 | 1 | The responses recorded for at least one condition fall outside the response scale stated in its text |
+| Stimulus given only as a version label | contrasts | 618 | 577 | 41 | The two texts are identical once numbers are masked; the stimulus is named by a version label and not described |
+| Empty stimulus | contrasts | 577 | 559 | 18 | The stimulus of at least one condition is an empty pair of quotation marks |
 
-Scored: 619 contrasts from 45 studies.
+Scored: 559 contrasts from 44 studies.
 
-SocSci210 records one row per participant response, each with the stimulus text
-that participant answered. Human condition means are means over those
-responses. A contrast is scored only if each of its two conditions corresponds
-to exactly one stimulus text and the two texts differ, so that the models and
-the participants respond to the same text.
+SocSci210 records one row per participant response, each with a text
+description of the stimulus and question, reconstructed from the original
+study. Human condition means are means over those responses. A contrast is
+scored only if each of its two conditions corresponds to exactly one text and
+the two texts differ, so that the models and the participants respond to the
+same description. The last three rules remove descriptions or responses that
+are defective on their face. They do not establish that a description is
+complete: some describe an image, graph or video without its content, and some
+are truncated.
 
 ## Replication archive
 

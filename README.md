@@ -118,7 +118,7 @@ same values.
   derived from it.
 - `data/benchmarks/` holds what the answers are scored against: treatment
   effects from the replication archive (1,455 contrasts, 65 experiments) and
-  SocSci210 (619 contrasts, 45 experiments), and human ratings of 1,000 words
+  SocSci210 (559 contrasts, 44 experiments), and human ratings of 1,000 words
   on five dimensions from PsychNorms.
 - `data/design/` holds the prompt design: for every prompt, its context
   sentence, format and profile.

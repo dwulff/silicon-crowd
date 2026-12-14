@@ -20,7 +20,7 @@ def test_data_files_are_the_published_versions():
 
 
 def test_benchmarks_have_the_reported_size_and_single_digit_scales():
-    for name, contrasts, studies in (("archive", 1455, 65), ("socsci210", 619, 45)):
+    for name, contrasts, studies in (("archive", 1455, 65), ("socsci210", 559, 44)):
         items, effects = data.criterion(name)
         assert len(effects) == contrasts and effects.study.nunique() == studies
         assert (items.lo >= 0).all() and (items.hi <= 9).all()
@@ -132,3 +132,17 @@ def test_every_persona_belongs_to_a_subgroup():
             assert set(prof.age[age.isna()]) == {"thirty to thirty-nine"}
         else:
             assert age.notna().all()
+
+
+def test_scored_socsci210_texts_differ_and_are_not_empty():
+    import re
+
+    items, effects = data.criterion("socsci210")
+    for frame in (items, effects):
+        for c in [c for c in ("study", "condition", "task", "reference") if c in frame]:
+            frame[c] = frame[c].astype(str)
+    pages = items.set_index(["study", "condition", "task"]).page
+    a = pages.loc[list(zip(effects.study, effects.condition, effects.task))].to_numpy()
+    b = pages.loc[list(zip(effects.study, effects.reference, effects.task))].to_numpy()
+    assert all(re.sub(r"\d+", "#", x) != re.sub(r"\d+", "#", y) for x, y in zip(a, b))
+    assert not any("“”" in x or "“”" in y for x, y in zip(a, b))
